@@ -324,6 +324,7 @@ const Projects: React.FC = () => {
                         <Button
                           variant="primary"
                           size="sm"
+                          className="bg-blue-600 text-white hover:bg-blue-700"
                           onClick={() => {
                             if (project.demoUrl) {
                               window.open(project.demoUrl, '_blank');
@@ -338,6 +339,7 @@ const Projects: React.FC = () => {
                         <Button
                           variant="secondary"
                           size="sm"
+                          className="bg-gray-800 text-white hover:bg-gray-900 dark:bg-gray-600 dark:hover:bg-gray-500"
                           onClick={() => {
                             if (project.repoUrl) {
                               window.open(project.repoUrl, '_blank');
