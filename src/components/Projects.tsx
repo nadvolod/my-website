@@ -10,7 +10,7 @@ import {
 } from '@heroicons/react/24/outline';
 import { AnimatePresence, motion } from 'framer-motion';
 import React, { useEffect, useMemo, useState } from 'react';
-import { DEMO_LINKS, GITHUB_LINKS } from '../config/stats';
+import { GITHUB_LINKS } from '../config/stats';
 import Button from './ui/Button';
 
 // Types
@@ -34,8 +34,7 @@ const featuredProjects: FeaturedProject[] = [
     description:
       'AI-Supported, zero code, test automation platform revolutionizing quality assurance',
     techStack: ['React', 'TypeScript', 'AI/ML', 'Node.js', 'GCP'],
-    demoUrl: 'https://vollq.ai',
-    status: 'live',
+    status: 'paused',
     highlights: [
       'Zero-code AI automation platform',
       'Enterprise-grade architecture',
@@ -49,7 +48,6 @@ const featuredProjects: FeaturedProject[] = [
     name: 'Abundance Board',
     description: 'AI-powered vision board application for goal setting and manifestation',
     techStack: ['React', 'TypeScript', 'AI', 'Next.js', 'Tailwind CSS', 'Supabase', 'Vercel'],
-    repoUrl: 'https://github.com/nadvolod/abundance-board',
     demoUrl: 'https://myvision0.vercel.app/',
     status: 'live',
     highlights: [
@@ -65,7 +63,7 @@ const featuredProjects: FeaturedProject[] = [
     description: 'Modern Next.js portfolio website with advanced performance optimization',
     techStack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     repoUrl: 'https://github.com/nadvolod/my-website',
-    demoUrl: 'https://nikolaydev.vercel.app/',
+    demoUrl: 'https://nikolayspeaks.com/',
     status: 'live',
     highlights: [
       'Next.js 15 with App Router',
@@ -82,7 +80,7 @@ const featuredProjects: FeaturedProject[] = [
       'Modern goal tracking and reflection application with mood analytics and streak tracking',
     techStack: ['React', 'TypeScript', 'Vite', 'Supabase', 'Tailwind CSS'],
     repoUrl: 'https://github.com/nadvolod/achieve-hub',
-    demoUrl: 'https://achievehub0.vercel.app/',
+    demoUrl: 'https://achieve-hub.lovable.app/landing',
     status: 'live',
     highlights: [
       'Daily reflection prompts',
@@ -99,8 +97,7 @@ const featuredProjects: FeaturedProject[] = [
       'A lightweight e-commerce web application built with Next.js 14+ and TypeScript for testing and workshop purposes. Features product catalog, shopping cart functionality, authentication system, and REST API endpoints - all using in-memory data.',
     techStack: ['Next.js', 'TypeScript', 'REST API', 'GitHub Spark AI'],
     repoUrl: GITHUB_LINKS.ecommerceTestApp,
-    demoUrl: DEMO_LINKS.ecommerceTestApp,
-    status: 'live',
+    status: 'paused',
     highlights: [
       'Product catalog with search & filtering',
       'Shopping cart functionality',
